@@ -1,0 +1,2 @@
+# .github
+Scrimba JS basics
